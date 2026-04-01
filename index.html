@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meat Carlos BBQ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+* {margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body {background:#0f0f0f;color:#fff;}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(0,0,0,0.8);
+  padding: 15px;
+  display:flex;
+  justify-content:center;
+  z-index:1000;
+}
+nav a {
+  color:#fff;
+  margin:0 20px;
+  text-decoration:none;
+  font-weight:600;
+}
+nav a:hover {color:#ff4d00;}
+
+/* HERO */
+.hero {
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.hero h1 {font-size:60px;background:rgba(0,0,0,0.6);padding:20px;}
+.hero p {margin:20px 0;}
+.btn {
+  background:#ff4d00;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  color:#fff;
+  margin:10px;
+  display:inline-block;
+}
+.btn:hover {background:#ff7300;}
+
+/* SECTION */
+.section {padding:80px 20px;text-align:center;}
+
+/* MENU */
+.menu {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.card {
+  background:#1a1a1a;
+  border-radius:15px;
+  overflow:hidden;
+  transition:0.3s;
+}
+.card img {width:100%;height:200px;object-fit:cover;}
+.card h3 {padding:10px;}
+.card:hover {transform:scale(1.05);}
+
+/* GALLERY */
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:10px;
+}
+.gallery img {width:100%;border-radius:10px;}
+
+/* REVIEWS */
+.review {
+  background:#1a1a1a;
+  margin:10px;
+  padding:20px;
+  border-radius:10px;
+}
+
+/* CONTACT */
+iframe {width:100%;height:300px;border:0;margin-top:20px;}
+
+/* FOOTER */
+footer {
+  background:#000;
+  padding:20px;
+  text-align:center;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  padding:15px;
+  border-radius:50%;
+  text-decoration:none;
+  color:#fff;
+  font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  <h1>🔥 Meat Carlos BBQ 🔥</h1>
+  <p>Premium BBQ Experience in Nugegoda</p>
+  <a class="btn" href="#menu">View Menu</a>
+  <a class="btn" href="#">Order Now</a>
+</div>
+
+<div class="section" id="menu">
+  <h2>Our Menu</h2>
+  <div class="menu">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e">
+      <h3>Chicken BBQ</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+      <h3>Beef Burger</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+      <h3>Pork Ribs</h3>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1555992336-03a23c9e7a8b">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+  </div>
+</div>
+
+<div class="section">
+  <h2>Customer Reviews</h2>
+  <div class="review">⭐️⭐️⭐️⭐️⭐️ Amazing BBQ and quick service!</div>
+  <div class="review">⭐️⭐️⭐️⭐️ Great taste, loved the pork ribs!</div>
+</div>
+
+<div class="section" id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 295 High Level Rd, Nugegoda</p>
+  <p>📞 077 744 4909</p>
+
+  <iframe src="https://maps.google.com/maps?q=nugegoda&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+
+<footer>
+  <p>© 2026 Meat Carlos BBQ</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/94777444909">💬</a>
+
+</body>
+</html>
